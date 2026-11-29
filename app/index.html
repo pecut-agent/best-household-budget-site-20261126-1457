@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestLedger — Household Budget</title>
+<meta name="description" content="A household budget planner: ledger, category budgets, bills, savings goals and monthly reports.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">N</span><span>NestLedger<small>Household budget planner</small></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/ledger" data-nav="ledger">Ledger</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/bills" data-nav="bills">Bills</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/report" data-nav="report">Report</a>
+    <a href="#/guides" data-nav="guides">Guides</a>
+  </nav>
+  <div class="monthbox">
+    <button id="prevMonth" aria-label="Previous month">‹</button>
+    <strong id="monthLabel">November 2026</strong>
+    <button id="nextMonth" aria-label="Next month">›</button>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="foot">NestLedger runs entirely in your browser. Sample household data is stored only on this page — add, edit and delete freely; reload to reset the sample.</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
